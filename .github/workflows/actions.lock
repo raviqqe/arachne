@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/bench.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-python@v7.1.0'
-        - 'homebrew/actions@2026.12.14.1'
+        - 'homebrew/actions@2026.12.21.1'
         - 'swatinem/rust-cache@v2.9.3'
     '.github/workflows/dependabot.yaml': []
     '.github/workflows/lint.yaml':
@@ -16,7 +16,7 @@ workflows:
         - 'swatinem/rust-cache@v2.9.3'
     '.github/workflows/test.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'homebrew/actions@2026.12.14.1'
+        - 'homebrew/actions@2026.12.21.1'
         - 'ruby/setup-ruby@v1.349.0'
         - 'swatinem/rust-cache@v2.9.3'
 dependencies:
@@ -35,9 +35,9 @@ dependencies:
         commit: 'sha1-6d4fd22b20465ccc0f7354476588e8df7c9ca0e0'
         owner_id: 44036562
         repo_id: 192625525
-    'homebrew/actions@2026.12.14.1':
-        ref: '2026.12.14.1'
-        commit: 'sha1-9938643fc0d849caeb9950072e7d54294e160eb2'
+    'homebrew/actions@2026.12.21.1':
+        ref: '2026.12.21.1'
+        commit: 'sha1-adc387859055a3361ce97cd8b835d79563269a3f'
         owner_id: 1503512
         repo_id: 202511568
     'raviqqe/muffy@v0.5.12':
