@@ -17,7 +17,7 @@ workflows:
     '.github/workflows/test.yaml':
         - 'actions/checkout@v7.0.1'
         - 'homebrew/actions@2026.12.28.1'
-        - 'ruby/setup-ruby@v1.351.0'
+        - 'ruby/setup-ruby@v1.353.0'
         - 'swatinem/rust-cache@v2.9.3'
 dependencies:
     'actions/cache@v6.1.0':
@@ -47,9 +47,9 @@ dependencies:
         repo_id: 972941557
         uses:
             - 'actions/cache@v6.1.0'
-    'ruby/setup-ruby@v1.351.0':
-        ref: 'v1.351.0'
-        commit: 'sha1-c04864c8440636611d91260c6d4f607989d5d39e'
+    'ruby/setup-ruby@v1.353.0':
+        ref: 'v1.353.0'
+        commit: 'sha1-34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b'
         owner_id: 210414
         repo_id: 231208785
     'streetsidesoftware/cspell-action@v10.0.0':
